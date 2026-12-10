@@ -23,6 +23,12 @@ h2{font-size:2rem;margin:.2em 0 1em}
 .thumb.doc img{object-position:0 50%;background:#fff}
 .card:hover .thumb img{transform:scale(1.04);filter:none}
 .card p{font-size:.85rem;margin:0}
+.rows{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+.rows .card{display:grid;grid-template-columns:1fr auto;column-gap:32px;row-gap:4px;align-items:center}
+.rows .card>*{grid-column:1}
+.rows .card .btns{grid-column:2;grid-row:1/span 3;margin-top:0}
+.rows .card .btn{padding-top:0;white-space:nowrap}
+@media(max-width:700px){.rows .card{grid-template-columns:1fr}.rows .card .btns{grid-column:1;grid-row:auto;margin-top:8px}}
 .honor-group{margin-top:2.2em;font-size:1.1rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .card h3{margin:0 0 4px;font-size:1.1rem}
 .card h3 a{text-decoration:none}
