@@ -44,8 +44,16 @@ https://drive.google.com/drive/folders/1khFz-UVYjwuDoe4TV1DNSg9evZy-0q0M?usp=dri
 
 | Deck | URL | Used in |
 |---|---|---|
-| Shoe Update | https://www.figma.com/deck/HFXSKMBQhfVLyrpqbncZQK/Shoe-Update?node-id=190-282 | research.html: Lattice Shoe Sole (View Slides) |
-| Studio Slides (Venair) | https://www.figma.com/deck/aZRlEGzaWmfbIgq8DiwEd3/Studio-Slides?node-id=601-14 | research.html: Venair (title/thumb + View Slides) |
+| Shoe Update | https://www.figma.com/deck/HFXSKMBQhfVLyrpqbncZQK/Shoe-Update?node-id=190-282 | research.html: Lattice Shoe Sole (title/thumb; View Report = Drive PDF) |
+| Studio Slides (Venair) | https://www.figma.com/deck/aZRlEGzaWmfbIgq8DiwEd3/Studio-Slides?node-id=601-14 | research.html: Venair (title/thumb; View Report = Drive PDF) |
+
+## YouTube videos
+
+| Project | URL | Used in |
+|---|---|---|
+| Fair-X Botanic Garden | https://youtu.be/t9-2vwBYHYY | arch.html (Watch Video) |
+| Oystopia | https://youtu.be/0gZ7s8Yt9D0 | arch.html (Watch Video) |
+| The Nocturne | https://youtu.be/puhAenyIUao | arch.html (Watch Video) |
 
 Still no file: **Orthogonal Bizarre Adventure** (hci.html). Upload one to the folder and add its link.
 
