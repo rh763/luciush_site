@@ -17,7 +17,7 @@ https://drive.google.com/drive/folders/1khFz-UVYjwuDoe4TV1DNSg9evZy-0q0M?usp=dri
 
 | File in Drive | Drive file ID | Used in |
 |---|---|---|
-| LuciusHu_CV.pdf | `1FWCy4owfWg17TLcvvKtEQwtSFLiHJUY8` | about.html (CV), honors.html (Full CV) |
+| LuciusHu_CV.pdf (in shared folder; always overwrite this one) | `1k2CibSQo6e0qs5h7QQDHT07b0-UjVXIQ` | about.html (CV) |
 | LuciusH_PORTFOLIO_15.pdf | `16VzBLotDj08zgdSVjRL3Dh8notg3r5z_` | about.html (PDF Portfolio) |
 | LuciusH_PORTFOLIO.pdf (2024) | `17sKyei1j6u_Od1QiReMVs7BEpAL7mXki` | not used |
 | Lattice_shoe_Technical Report_26spring.pdf | `1aYcA7HuC_KqAFb3Zflp-Z0IBBBPyJpBC` | research.html: Customized TPU Lattice Shoe Sole |
