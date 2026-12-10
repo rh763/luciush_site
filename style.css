@@ -1,0 +1,35 @@
+:root{--fg:#111;--muted:#666;--line:#ddd;--accent:#b5452b;--bg:#fafaf7}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--fg);background:var(--bg);line-height:1.55}
+a{color:inherit}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:10}
+.nav{max-width:1100px;margin:auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:14px 20px;gap:10px}
+.brand{font-weight:700;letter-spacing:.15em;text-decoration:none}
+.nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:18px;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:.85rem;letter-spacing:.1em}
+.nav ul a:hover,.nav ul a.active{color:var(--accent)}
+main{max-width:1100px;margin:auto;padding:40px 20px}
+.hero{padding:60px 0 40px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(2.5rem,8vw,5.5rem);line-height:1;margin:0 0 20px;letter-spacing:.02em}
+.hero p{margin:4px 0;color:var(--muted)}
+.eyebrow{color:var(--muted);text-transform:uppercase;letter-spacing:.15em;font-size:.8rem;margin:0}
+h2{font-size:2rem;margin:.2em 0 1em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.card{border:1px solid var(--line);background:#fff;padding:22px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0 0 4px;font-size:1.1rem}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem}
+.tags{font-size:.85rem}
+.note{font-size:.85rem;color:var(--accent)}
+.btn{display:inline-block;margin-top:auto;padding-top:10px;font-size:.85rem;font-weight:600;color:var(--accent);text-decoration:none}
+.btn:hover{text-decoration:underline}
+.about{display:grid;grid-template-columns:1fr;gap:20px;max-width:720px}
+.about .links a{margin-right:20px;font-weight:600;color:var(--accent)}
+.honor{display:grid;grid-template-columns:80px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.honor .yr{color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:60px}
+.foot{max-width:1100px;margin:auto;padding:30px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;font-size:.9rem}
+.foot h4{margin:0 0 8px;letter-spacing:.1em;font-size:.8rem;text-transform:uppercase}
+.foot p{margin:2px 0}
+.copy{text-align:center;color:var(--muted);font-size:.8rem;padding-bottom:20px}
