@@ -58,7 +58,14 @@ To change the portrait, replace this file with one of the same name, or update t
 | ORCID | https://orcid.org/0009-0004-4430-9357 |
 | LinkedIn | https://www.linkedin.com/in/luciush0617/ |
 | Instagram | https://www.instagram.com/luciuslecter/ |
-| Voronoi Lattice Generator | https://rh763.github.io/Little-Tools/Voronoi_Lattice_Generator/ (research.html card, index.html footer) |
+| Voronoi Lattice Generator | https://rh763.github.io/Little-Tools/Voronoi_Lattice_Generator/ (tools.html card, index.html footer) |
+| Parametric TPMS Jewelry | https://rh763.github.io/Little-Tools/parametric_jewelry/ (tools.html card, index.html footer) |
+
+## Card thumbnails from Drive
+
+Cards with no Wix image use the first page of their Drive PDF as a thumbnail:
+`https://drive.google.com/thumbnail?id=<ID>&sz=w800` (research.html: Venair; hci.html: Morphonic, FELIS).
+To use a different image, upload it to the Drive folder (shared as "Anyone with the link") and put its ID in that URL.
 | Original Wix site | https://luciush0617.wixsite.com/my-site-1 |
 
 The footer is repeated in all six `.html` files, so a change to a profile link has to be made in each of them.
