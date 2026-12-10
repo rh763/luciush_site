@@ -40,6 +40,13 @@ https://drive.google.com/drive/folders/1khFz-UVYjwuDoe4TV1DNSg9evZy-0q0M?usp=dri
 | Lux Colored headpic.jpg | `1VTkwnnsjTkDZ7rOd0SsuH1U8vN81YaIS` | not used (site uses `resources/261118_headpic.png`) |
 | Transcripts (Cornell / undergraduate) | `1f7Ta3GRkcJsjTKEPQOBlt5mBFDT6_n5x`, `1L6E3-cYDS0_SKRGEXNoCrVI9hN2k-7Vs` | not used (private) |
 
+## Figma slide decks
+
+| Deck | URL | Used in |
+|---|---|---|
+| Shoe Update | https://www.figma.com/deck/HFXSKMBQhfVLyrpqbncZQK/Shoe-Update?node-id=190-282 | research.html: Lattice Shoe Sole (View Slides) |
+| Studio Slides (Venair) | https://www.figma.com/deck/aZRlEGzaWmfbIgq8DiwEd3/Studio-Slides?node-id=601-14 | research.html: Venair (title/thumb + View Slides) |
+
 Still no file: **Orthogonal Bizarre Adventure** (hci.html). Upload one to the folder and add its link.
 
 ## Images in this repo
