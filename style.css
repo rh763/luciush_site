@@ -44,6 +44,7 @@ h2{font-size:2rem;margin:.2em 0 1em}
 .about .links a{margin-right:20px;font-weight:600;color:var(--accent)}
 .honor{display:grid;grid-template-columns:80px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
 .honor .yr{color:var(--muted)}
+.honor .logo{width:20px;height:20px;object-fit:contain;vertical-align:-4px;margin-right:8px;border-radius:3px}
 footer{border-top:1px solid var(--line);margin-top:60px}
 .foot{max-width:1100px;margin:auto;padding:30px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;font-size:.9rem}
 .foot h4{margin:0 0 8px;letter-spacing:.1em;font-size:.8rem;text-transform:uppercase}
