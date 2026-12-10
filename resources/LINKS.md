@@ -21,7 +21,11 @@ https://drive.google.com/drive/folders/1khFz-UVYjwuDoe4TV1DNSg9evZy-0q0M?usp=dri
 | LuciusH_PORTFOLIO_15.pdf | `16VzBLotDj08zgdSVjRL3Dh8notg3r5z_` | about.html (PDF Portfolio) |
 | LuciusH_PORTFOLIO.pdf (2024) | `17sKyei1j6u_Od1QiReMVs7BEpAL7mXki` | not used |
 | Lattice_shoe_Technical Report_26spring.pdf | `1aYcA7HuC_KqAFb3Zflp-Z0IBBBPyJpBC` | research.html: Customized TPU Lattice Shoe Sole |
-| Application_Notes_03_Lattice Shoe Sole.pdf | `1bFWnAANncCTHlPcLsPIl2kh10Lhps9PY` | not used (alternative for the shoe sole) |
+| Application_Notes_01_Fillet.pdf | `1gDWRFaM1JCRvZ7axkfeTq8lR-1wIcGJT` | tools.html: Tutorials & Scripts |
+| Application_Notes_02_TPMS Equa.pdf | `1hafuq7olQOoH-5-wI6U0-h2JC0yht0Q4` | tools.html: Tutorials & Scripts |
+| Application_Notes_03_Lattice Shoe Sole.pdf | `1bFWnAANncCTHlPcLsPIl2kh10Lhps9PY` | tools.html: Tutorials & Scripts |
+| Application_Notes_04_Gradient Gyroid Equa.pdf | `1c8II_MVbiHKMZG4_G93uR5L7wz2gdeGh` | tools.html: Tutorials & Scripts |
+| Ntop_Lattice_tutorial.pdf | not shared yet (ID not visible publicly) | not used: share it and add a card in tools.html |
 | 260508_Lucius_AM_Final Presentation.pdf | `1uKPMcxxtcYIWK8I-oRrP_VSEFGH46Bt9` | research.html: TPU Soft Lattice Library |
 | 260529_Ceramic_technical report.pdf | `1eMP4or0qhxdIx2mudvTV4DzZa-tLDnCY` | research.html: Modular Ceramic Artificial Reef |
 | dragonfly drone_technical report.pdf | `1EIf9wfu57Gp284AMuGacHPVeyIYMlTLB` | research.html: Venair |
