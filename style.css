@@ -50,7 +50,7 @@ h2{font-size:2rem;margin:.2em 0 1em}
 .pub a{color:var(--accent);font-weight:600}
 .social a:hover img{opacity:1}
 .about{display:grid;grid-template-columns:160px 1fr;gap:40px;max-width:960px;align-items:start}
-.headpic{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%;border:1px solid var(--line)}
+.headpic{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%;border:1px solid var(--line);image-rendering:auto;filter:blur(.4px)}
 @media(max-width:700px){.about{grid-template-columns:1fr}.headpic{max-width:140px}}
 .about .links a{margin-right:20px;font-weight:600;color:var(--accent)}
 .honor{display:grid;grid-template-columns:80px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
