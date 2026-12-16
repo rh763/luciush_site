@@ -35,6 +35,7 @@ h2{font-size:2rem;margin:.2em 0 1em}
 .card h3 a:hover{color:var(--accent)}
 .meta{color:var(--muted);font-size:.85rem}
 .card .advisor{margin-top:1em}
+.award a{text-decoration:underline;text-underline-offset:3px}
 .tags{font-size:.85rem}
 .note{font-size:.85rem;color:var(--accent)}
 .btn{display:inline-block;margin-top:auto;padding-top:10px;font-size:.85rem;font-weight:600;color:var(--accent);text-decoration:none}
