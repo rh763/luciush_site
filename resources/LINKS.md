@@ -21,6 +21,7 @@ https://drive.google.com/drive/folders/1khFz-UVYjwuDoe4TV1DNSg9evZy-0q0M?usp=dri
 | LuciusH_PORTFOLIO_15.pdf | `16VzBLotDj08zgdSVjRL3Dh8notg3r5z_` | about.html (PDF Portfolio) |
 | LuciusH_PORTFOLIO.pdf (2024) | `17sKyei1j6u_Od1QiReMVs7BEpAL7mXki` | not used |
 | Lattice_shoe_Technical Report_26spring.pdf | `1aYcA7HuC_KqAFb3Zflp-Z0IBBBPyJpBC` | research.html: Customized TPU Lattice Shoe Sole |
+| MAE5700_Final_Report_Team17_261215.pdf | `1YbyUjm5Wt2DtIqxcwzMRT0bf0ecvPNdG` | research.html: MAE 5700 Final Project (title, thumb, View Report) |
 | Application_Notes_01_Fillet.pdf | `1gDWRFaM1JCRvZ7axkfeTq8lR-1wIcGJT` | tools.html: Tutorials & Scripts |
 | Application_Notes_02_TPMS Equa.pdf | `1hafuq7olQOoH-5-wI6U0-h2JC0yht0Q4` | tools.html: Tutorials & Scripts |
 | Application_Notes_03_Lattice Shoe Sole.pdf | `1bFWnAANncCTHlPcLsPIl2kh10Lhps9PY` | tools.html: Tutorials & Scripts |
